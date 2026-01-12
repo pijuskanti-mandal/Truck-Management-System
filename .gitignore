@@ -1,0 +1,24 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+*.iml
+*.idea/
+*.classpath
+*.project
+*.settings/
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Spring Boot specific
+spring-boot-*.jar
